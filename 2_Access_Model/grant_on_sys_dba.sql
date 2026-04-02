@@ -1,0 +1,1 @@
+GRANT EXECUTE ON SYS.UTL_HTTP TO proiect_integrare;
