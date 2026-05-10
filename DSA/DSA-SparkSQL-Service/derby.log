@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Sun May 10 19:50:31 EEST 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019e-12cc-2ef8-00000192ae30 
+on database directory C:\Users\Cosmin\Desktop\FDB_OLAP_Steam\DSA\DSA-SparkSQL-Service\metastore_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@76ed5528 
+Loaded from file:/C:/Users/Cosmin/.m2/repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar
+java.vendor=Eclipse Adoptium
+java.runtime.version=21.0.11+10-LTS
+user.dir=C:\Users\Cosmin\Desktop\FDB_OLAP_Steam\DSA\DSA-SparkSQL-Service
+os.name=Windows 10
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
